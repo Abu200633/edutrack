@@ -1,0 +1,162 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("assets/plus-jakarta-sans.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Code Pro";
+  src: url("assets/source-code-pro.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+:where(*), :where(*)::before, :where(*)::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  --un-ring-offset-shadow: 0 0 #0000;
+  --un-ring-shadow: 0 0 #0000;
+  --un-blur: ;
+  --un-brightness: ;
+  --un-contrast: ;
+  --un-grayscale: ;
+  --un-hue-rotate: ;
+  --un-invert: ;
+  --un-saturate: ;
+  --un-sepia: ;
+}
+.code-font { font-family: "Source Code Pro", monospace; }
+html { color: #0f172a; background: #f8fafc; }
+body { margin: 0; font: 400 14px/1.5 "Plus Jakarta Sans", sans-serif; }
+p, h1, h2, h3, h4, h5, h6 { margin: 0; font: inherit; }
+a { color: inherit; text-decoration: none; }
+button, input, select { color: inherit; font-family: inherit; }
+button { appearance: none; padding: 0; border-style: solid; background: transparent; text-align: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible, a:focus-visible, select:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+[hidden] { display: none !important; }
+#app { min-height: 100dvh; }
+[data-screen] { min-height: 100dvh; }
+[data-screen="sign-in"] { min-height: max(1024px, 100dvh); }
+[data-name="Clean Auth Header"], [data-name="Minimal Footer"] { margin-inline: auto; }
+[data-sidebar] a:hover, [data-sidebar] a[aria-current="page"] { background: #eef2ff; color: #312e81; }
+[data-sidebar] a { border-radius: 12px; }
+[data-name="MAIN CONTENT SHELL"], [data-name="MAIN CONTENT"] { min-width: 0; }
+[data-screen]:not([data-screen="sign-in"]) main { min-width: 0; }
+.row-1 { grid-row: 1; }
+.row-2 { grid-row: 2; }
+.row-3 { grid-row: 3; }
+.row-4 { grid-row: 4; }
+.col-1 { grid-column: 1; }
+.col-2 { grid-column: 2; }
+.col-3 { grid-column: 3; }
+.col-4 { grid-column: 4; }
+.col-5 { grid-column: 5; }
+.col-6 { grid-column: 6; }
+.col-7 { grid-column: 7; }
+.input-shell .screen-input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  padding: 0 35px;
+  border: 0;
+  background: transparent;
+  font-size: 13px;
+  outline-offset: -2px;
+}
+.input-shell input::placeholder { color: #6b7280; opacity: 1; }
+#campus-id, #campus-password { padding-inline: 40px; font-size: 15px; }
+.keep-signed-in { width: 16px; height: 16px; margin: 0; accent-color: #4f46e5; }
+[data-role-option] { flex: 1 1 0; min-width: 0; padding-inline: 4px; background: transparent; filter: none; }
+[data-role-option][aria-pressed="true"] { background: white; box-shadow: 0 1px 2px #0f172a14; }
+[data-role-option][aria-pressed="true"] p { color: #0f172a; }
+[data-role-option][aria-pressed="false"] p { color: #475569; }
+[data-name="Filters"] { gap: 16px; justify-content: space-between; flex-wrap: wrap; }
+[data-name="Filters"] select { min-width: 152px; }
+[data-action="sidebar"]::after { content: "☰"; }
+[data-action="theme"]::after { content: "☾"; }
+[data-action="password"]::after { content: "◉"; }
+[data-action="notifications"]::after { content: "♧"; }
+[data-action="roster-cards"]::after { content: "▦"; }
+[data-action="roster-table"]::after { content: "≡"; }
+[data-action="student-report"]::after { content: "↓"; }
+[data-action="sidebar"]::after, [data-action="theme"]::after, [data-action="notifications"]::after,
+[data-action="roster-cards"]::after, [data-action="roster-table"]::after, [data-action="student-report"]::after,
+[data-action="password"]::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  line-height: 1;
+  color: #475569;
+  font-size: 16px;
+  pointer-events: none;
+}
+[data-name="CCS Campus secure academic portal"], [data-name="CCS Campus smart classroom environment"] { background: #1e293b; }
+.demo-note { position: absolute; inset: auto 0 100px; padding: 0 16px 16px; color: #475569; font-size: 12px; text-align: center; }
+#message { width: min(460px, 92vw); max-height: 80vh; padding: 24px; border: 1px solid #e2e8f0; border-radius: 18px; color: #0f172a; background: white; box-shadow: 0 24px 48px #0f172a33; }
+#message::backdrop { background: #0f172a55; }
+#message h2 { margin-block-end: 12px; font-size: 20px; font-weight: 700; }
+#message li { margin-block: 6px; }
+#message a { color: #4338ca; text-decoration: underline; }
+.dialog-close { float: right; width: 32px; height: 32px; text-align: center; font-size: 22px; }
+.roster-table { width: 100%; border-collapse: collapse; background: white; color: #0f172a; }
+.roster-table td, .roster-table th { padding: 12px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+.roster-table button { color: #4338ca; text-decoration: underline; }
+.sidebar-closed [data-sidebar] { display: none; }
+html[data-theme="dark"] { color-scheme: dark; background: #131b2c; }
+html[data-theme="dark"] [data-screen] { background: #131b2c !important; }
+html[data-theme="dark"] :is(.bg-white, .bg-\[\#f8fafc\], .bg-\[\#f1f5f9\]) { background-color: #1e293b; }
+html[data-theme="dark"] :is(.text-\[\#0f172a\], .text-\[\#475569\], .text-\[\#6b7280\]) { color: #e2e8f0; }
+html[data-theme="dark"] .border-\[\#e2e8f0\] { border-color: #334155; }
+html[data-theme="dark"] .demo-note { color: #cbd5e1; }
+html[data-theme="dark"] [data-role-option][aria-pressed="true"] p { color: #0f172a; }
+html[data-theme="dark"] [data-role-option][aria-pressed="false"] p { color: #e2e8f0; }
+@media (max-width: 1050px) {
+  [data-name="Student Profile Cards Grid"] { flex-wrap: wrap; justify-content: start; }
+  [data-name="Student Profile Cards Grid"] > article { flex-basis: 250px; }
+  [data-screen]:not([data-screen="sign-in"]) main { overflow: auto; }
+  [data-name="Nav - Breadcrumb"] { display: none; }
+}
+@media (max-width: 760px) {
+  [data-screen="sign-in"] { min-height: 100dvh; }
+  [data-name="Clean Auth Header:margin"], [data-name="Minimal Footer:margin"] { padding-inline: 0; }
+  [data-name="Main Centered Split Card"] { padding: 24px 16px 42px; }
+  .demo-note { bottom: 0; }
+  [data-name="Main Centered Split Card"] > div { display: block; height: auto; }
+  [data-name="Left Branding & Security Panel"] > div, [data-name="Right Sign In Form"] > div { padding: 20px; gap: 16px; }
+  [data-name="Left Branding & Security Panel"] [data-name="CCS Campus secure academic portal"] { display: none; }
+  [data-sidebar] { display: none; }
+  .sidebar-open [data-sidebar] {
+    display: flex;
+    position: fixed;
+    inset: 64px auto 0 0;
+    min-height: 0;
+    overflow: auto;
+    z-index: 5;
+    box-shadow: 0 12px 32px #0f172a30;
+  }
+  [data-screen]:not([data-screen="sign-in"]) header { flex-wrap: wrap; height: auto; min-height: 64px; padding: 8px 12px; }
+  [data-screen]:not([data-screen="sign-in"]) header > div { max-width: 100%; flex-wrap: wrap; }
+  [data-name="Filters"] > div { min-width: min(230px, 100%); }
+}
+.attendance-radio { width: 16px; height: 16px; margin: 0; accent-color: #4f46e5; }
+button[data-action="submission-filter"][aria-pressed="true"] { background: #eef2ff; color: #312e81; }
+@media (max-width: 760px) {
+  [data-name="Clean Auth Header"], [data-name="Minimal Footer"] { flex-wrap: wrap; padding-inline: 16px; gap: 10px 16px; }
+  [data-name="Left Branding & Security Panel"] .whitespace-nowrap,
+  [data-name="Staff-only account notice"] .whitespace-nowrap { white-space: normal; }
+  [data-name="Staff-only account notice"] > :last-child,
+  [data-name="Staff-only account notice"] .w-full,
+  [data-name="Right Sign In Form"] { min-width: 0; max-width: 100%; }
+  [data-name="Staff-only account notice"] br { display: none; }
+}
+.login-status { color: #be123c; font-size: 13px; font-weight: 650; }
+.login-status:empty { display: none; }
+[data-screen="sign-in"] [data-name="Main Centered Split Card"] > div { min-height: 594px; height: auto; }
+[data-screen="sign-in"] [data-name="Main Centered Split Card"] > div:has(.login-status:not(:empty)) { grid-template-rows: auto; }
+[data-screen="sign-in"] button:disabled { cursor: wait; opacity: .75; }
+.academic-sample-note { margin: 12px 24px 0; color: #64748b; font-size: 12px; }
+html[data-theme="dark"] .academic-sample-note { color: #cbd5e1; }

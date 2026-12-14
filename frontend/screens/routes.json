@@ -1,0 +1,702 @@
+[
+  {
+    "id": "1:2",
+    "name": "L01 - My Students",
+    "width": 1440,
+    "height": 1047,
+    "title": "My Students",
+    "path": "lecturer/my-students",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:301",
+    "name": "L02 - My Subjects",
+    "width": 1440,
+    "height": 1047,
+    "title": "My Subjects",
+    "path": "lecturer/my-subjects",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:488",
+    "name": "L03 - Attendance",
+    "width": 1440,
+    "height": 1047,
+    "title": "Attendance",
+    "path": "lecturer/attendance",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:694",
+    "name": "L04 - Assignments",
+    "width": 1440,
+    "height": 1047,
+    "title": "Assignments",
+    "path": "lecturer/assignments",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:874",
+    "name": "EduTrack 3.0 \u2014 Sign In (Regenerated)",
+    "width": 1280,
+    "height": 1024,
+    "title": "Sign In",
+    "path": "",
+    "role": "",
+    "html": "screens/1-874.html"
+  },
+  {
+    "id": "1:989",
+    "name": "L05 - Student Submissions",
+    "width": 1440,
+    "height": 1047,
+    "title": "Student Submissions",
+    "path": "lecturer/student-submissions",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:1134",
+    "name": "L06 - Digital Library",
+    "width": 1280,
+    "height": 1047,
+    "title": "Digital Library",
+    "path": "lecturer/digital-library",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:1502",
+    "name": "L07 - Teaching Timetable",
+    "width": 1280,
+    "height": 1047,
+    "title": "Teaching Timetable",
+    "path": "lecturer/teaching-timetable",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:1751",
+    "name": "L09 - Examinations",
+    "width": 1280,
+    "height": 1047,
+    "title": "Examinations",
+    "path": "lecturer/examinations",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:1986",
+    "name": "L08 - Smart Calendar",
+    "width": 1280,
+    "height": 1047,
+    "title": "Smart Calendar",
+    "path": "lecturer/smart-calendar",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:2262",
+    "name": "L10 - Marks & Results",
+    "width": 1280,
+    "height": 1047,
+    "title": "Marks & Results",
+    "path": "lecturer/marks-and-results",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:2544",
+    "name": "L11 - Announcements",
+    "width": 1280,
+    "height": 1045,
+    "title": "Announcements",
+    "path": "lecturer/announcements",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:2772",
+    "name": "L12 - Notifications",
+    "width": 1280,
+    "height": 1047,
+    "title": "Notifications",
+    "path": "lecturer/notifications",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:2990",
+    "name": "L13 - Lecturer Profile",
+    "width": 1280,
+    "height": 1047,
+    "title": "Lecturer Profile",
+    "path": "lecturer/lecturer-profile",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:3194",
+    "name": "L19 - Class Memories",
+    "width": 1280,
+    "height": 1047,
+    "title": "Class Memories",
+    "path": "lecturer/class-memories",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:3664",
+    "name": "L19.1 - Create New Album",
+    "width": 1280,
+    "height": 1024,
+    "title": "Create New Album",
+    "path": "lecturer/create-new-album",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:3842",
+    "name": "L19.2 - Upload Photos",
+    "width": 1280,
+    "height": 1024,
+    "title": "Upload Photos",
+    "path": "lecturer/upload-photos",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:4023",
+    "name": "L14 - Lecturer Settings",
+    "width": 1280,
+    "height": 1044,
+    "title": "Lecturer Settings",
+    "path": "lecturer/lecturer-settings",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:4216",
+    "name": "L19.3 - Album Details",
+    "width": 1280,
+    "height": 1024,
+    "title": "Album Details",
+    "path": "lecturer/album-details",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:4378",
+    "name": "L19.4 - Manage My Photos",
+    "width": 1280,
+    "height": 1024,
+    "title": "Manage My Photos",
+    "path": "lecturer/manage-my-photos",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:4575",
+    "name": "L19.5 - Edit Album",
+    "width": 1280,
+    "height": 1024,
+    "title": "Edit Album",
+    "path": "lecturer/edit-album",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:4725",
+    "name": "L19.6 - Edit Photo Details",
+    "width": 1280,
+    "height": 1024,
+    "title": "Edit Photo Details",
+    "path": "lecturer/edit-photo-details",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:4860",
+    "name": "L19.7 - Full-Screen Photo Viewer",
+    "width": 1280,
+    "height": 1024,
+    "title": "Full-Screen Photo Viewer",
+    "path": "lecturer/full-screen-photo-viewer",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:4928",
+    "name": "L19.8 - Slideshow Mode",
+    "width": 1280,
+    "height": 1024,
+    "title": "Slideshow Mode",
+    "path": "lecturer/slideshow-mode",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:4984",
+    "name": "L19.9 - My Uploads and Drafts",
+    "width": 1280,
+    "height": 1024,
+    "title": "My Uploads and Drafts",
+    "path": "lecturer/my-uploads-and-drafts",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:5156",
+    "name": "L19.10 - Confirmation and Feedback Modals",
+    "width": 1280,
+    "height": 1024,
+    "title": "Confirmation and Feedback Modals",
+    "path": "lecturer/confirmation-and-feedback-modals",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:5287",
+    "name": "L15 - Academic Reports",
+    "width": 1280,
+    "height": 1047,
+    "title": "Academic Reports",
+    "path": "lecturer/academic-reports",
+    "role": "lecturer",
+    "html": null
+  },
+  {
+    "id": "1:5539",
+    "name": "S01 - Student Dashboard",
+    "width": 1280,
+    "height": 1024,
+    "title": "Student Dashboard",
+    "path": "student/student-dashboard",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:9428",
+    "name": "S13.2 - Full-Screen Photo Viewer",
+    "width": 1280,
+    "height": 1024,
+    "title": "Full-Screen Photo Viewer",
+    "path": "student/full-screen-photo-viewer",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:11447",
+    "name": "Html \u2192 Body",
+    "width": 1280,
+    "height": 1024,
+    "title": "Class Memories \u2014 Slideshow",
+    "path": "student/class-memories-slideshow",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:10333",
+    "name": "S13.1 - Album Details",
+    "width": 1280,
+    "height": 1024,
+    "title": "Album Details",
+    "path": "student/album-details",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:5810",
+    "name": "S02 - My Subjects",
+    "width": 1280,
+    "height": 1024,
+    "title": "My Subjects",
+    "path": "student/my-subjects",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:6052",
+    "name": "S03 - Attendance",
+    "width": 1448,
+    "height": 1024,
+    "title": "Attendance",
+    "path": "student/attendance",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:6280",
+    "name": "S04 - Assignments",
+    "width": 1280,
+    "height": 1024,
+    "title": "Assignments",
+    "path": "student/assignments",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:6491",
+    "name": "S05 - Digital Library",
+    "width": 1280,
+    "height": 1024,
+    "title": "Digital Library",
+    "path": "student/digital-library",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:6676",
+    "name": "S06 - Class Timetable",
+    "width": 1280,
+    "height": 1024,
+    "title": "Class Timetable",
+    "path": "student/class-timetable",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:6881",
+    "name": "S09 - Marks & Results",
+    "width": 1280,
+    "height": 1024,
+    "title": "Marks & Results",
+    "path": "student/marks-and-results",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:7104",
+    "name": "S12 - Student Profile",
+    "width": 1280,
+    "height": 1024,
+    "title": "Student Profile",
+    "path": "student/student-profile",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:7273",
+    "name": "S07 - Smart Calendar",
+    "width": 1280,
+    "height": 1024,
+    "title": "Smart Calendar",
+    "path": "student/smart-calendar",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:7538",
+    "name": "S10 - Announcements",
+    "width": 1280,
+    "height": 1024,
+    "title": "Announcements",
+    "path": "student/announcements",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:7700",
+    "name": "S13 - Settings",
+    "width": 1280,
+    "height": 1024,
+    "title": "Settings",
+    "path": "student/settings",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:7880",
+    "name": "S08 - Examinations",
+    "width": 1280,
+    "height": 1024,
+    "title": "Examinations",
+    "path": "student/examinations",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:8083",
+    "name": "S11 - Notifications",
+    "width": 1280,
+    "height": 1024,
+    "title": "Notifications",
+    "path": "student/notifications",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "1:8261",
+    "name": "S13 - Class Memories",
+    "width": 1280,
+    "height": 1024,
+    "title": "Class Memories",
+    "path": "student/class-memories",
+    "role": "student",
+    "html": null
+  },
+  {
+    "id": "3:746",
+    "name": "A01 - Admin Dashboard",
+    "width": 1280,
+    "height": 1465,
+    "title": "Admin Dashboard",
+    "path": "admin/admin-dashboard",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:1296",
+    "name": "A02 - User Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "User Management",
+    "path": "admin/user-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:1740",
+    "name": "A03 - Student Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Student Management",
+    "path": "admin/student-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:2161",
+    "name": "A04 - Lecturer Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Lecturer Management",
+    "path": "admin/lecturer-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:2549",
+    "name": "A05 - Module Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Module Management",
+    "path": "admin/module-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:2962",
+    "name": "A06 - Attendance Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Attendance Management",
+    "path": "admin/attendance-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:3298",
+    "name": "A07 - Assignment Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Assignment Management",
+    "path": "admin/assignment-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:3640",
+    "name": "A08 - Submission Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Submission Management",
+    "path": "admin/submission-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:3979",
+    "name": "A09 - Digital Library",
+    "width": 1280,
+    "height": 1465,
+    "title": "Digital Library",
+    "path": "admin/digital-library",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:4276",
+    "name": "A10 - Timetable Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Timetable Management",
+    "path": "admin/timetable-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:4601",
+    "name": "A11 - Smart Calendar",
+    "width": 1280,
+    "height": 1465,
+    "title": "Smart Calendar",
+    "path": "admin/smart-calendar",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:4926",
+    "name": "A12 - Examination Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Examination Management",
+    "path": "admin/examination-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:5251",
+    "name": "A13 - Marks and Results",
+    "width": 1280,
+    "height": 1465,
+    "title": "Marks and Results",
+    "path": "admin/marks-and-results",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:5577",
+    "name": "A14 - Achievement Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Achievement Management",
+    "path": "admin/achievement-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:77261",
+    "name": "A15 - Class Memories",
+    "width": 1280,
+    "height": 1465,
+    "title": "Class Memories",
+    "path": "admin/class-memories",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:77530",
+    "name": "A16 - Announcement Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Announcement Management",
+    "path": "admin/announcement-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:77780",
+    "name": "A17 - Notification Management",
+    "width": 1280,
+    "height": 1465,
+    "title": "Notification Management",
+    "path": "admin/notification-management",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:78037",
+    "name": "A18 - Reports and Analytics",
+    "width": 1280,
+    "height": 1465,
+    "title": "Reports and Analytics",
+    "path": "admin/reports-and-analytics",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:78316",
+    "name": "A19 - Activity Logs",
+    "width": 1280,
+    "height": 1465,
+    "title": "Activity Logs",
+    "path": "admin/activity-logs",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:78589",
+    "name": "A20 - Login History",
+    "width": 1280,
+    "height": 1465,
+    "title": "Login History",
+    "path": "admin/login-history",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:78865",
+    "name": "A21 - Database Backup",
+    "width": 1280,
+    "height": 1465,
+    "title": "Database Backup",
+    "path": "admin/database-backup",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:79232",
+    "name": "A22 - Class Settings",
+    "width": 1280,
+    "height": 1465,
+    "title": "Class Settings",
+    "path": "admin/class-settings",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:79553",
+    "name": "A23 - System Settings",
+    "width": 1280,
+    "height": 1465,
+    "title": "System Settings",
+    "path": "admin/system-settings",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:79838",
+    "name": "A24 - Administrator Profile",
+    "width": 1280,
+    "height": 1465,
+    "title": "Administrator Profile",
+    "path": "admin/administrator-profile",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:80140",
+    "name": "A25 - Account Security",
+    "width": 1280,
+    "height": 1465,
+    "title": "Account Security",
+    "path": "admin/account-security",
+    "role": "admin",
+    "html": null
+  },
+  {
+    "id": "3:80434",
+    "name": "A26 - Logout Confirmation",
+    "width": 1280,
+    "height": 1024,
+    "title": "Logout Confirmation",
+    "path": "admin/logout-confirmation",
+    "role": "admin",
+    "html": null
+  }
+]
